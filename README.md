@@ -9,8 +9,6 @@ Scrape recently funded companies with Apify, enrich decision-makers via Apollo.i
 
 > Community nodes are used, and this template can only be used on **self-hosted n8n instances**.
 
-<img width="1259" height="371" alt="workflow_image_lead_gen_493f01d2a1" src="https://github.com/user-attachments/assets/9380914d-0e22-4369-992b-9f756c60642b" />
-
 This n8n template from Intuz provides a complete solution to automate your entire B2B lead generation pipeline, from discovering recently funded companies to drafting hyper-personalized outreach emails with AI.
 
 ## Who’s this workflow for?
